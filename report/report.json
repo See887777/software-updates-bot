@@ -240,8 +240,8 @@
       ],
       "name": "Adoptium jdk8 windows x64",
       "website": "https://adoptium.net/releases.html?variant=openjdk8&jvmVariant=hotspot",
-      "version": "jdk8u512-b09",
-      "checkDate": "Nov 5, 2026, 7:13:48 PM",
+      "version": "jdk8u514-b01",
+      "checkDate": "Nov 29, 2026, 10:22:00 PM",
       "logo": "ADOPTIUM"
     },
     {

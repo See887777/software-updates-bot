@@ -32,6 +32,18 @@
   <dc:subject>Video player</dc:subject>
   <dc:subject>VLC</dc:subject>
   <entry>
+    <title>Adoptium jdk8 windows x64 -- jdk8u514-b01</title>
+    <link rel="alternate" href="https://adoptium.net/releases.html?variant=openjdk8&amp;jvmVariant=hotspot" />
+    <author>
+      <name />
+    </author>
+    <id />
+    <modified>2026-11-29T22:22:00Z</modified>
+    <issued>2026-11-29T22:22:00Z</issued>
+    <summary type="text/plain" mode="escaped">Adoptium jdk8 windows x64 -- jdk8u514-b01 -- Sun Nov 29 22:22:00 UTC 2026</summary>
+    <dc:date>2026-11-29T22:22:00Z</dc:date>
+  </entry>
+  <entry>
     <title>Gradle -- 9.9.3</title>
     <link rel="alternate" href="https://gradle.org/releases/" />
     <author>
@@ -210,18 +222,6 @@
     <issued>2026-11-06T18:40:09Z</issued>
     <summary type="text/plain" mode="escaped">K-Lite Codec Pack Basic -- 20.1.0 to 20.2.0 ~ 2026-11-06 -- Fri Nov 06 18:40:09 UTC 2026</summary>
     <dc:date>2026-11-06T18:40:09Z</dc:date>
-  </entry>
-  <entry>
-    <title>Adoptium jdk8 windows x64 -- jdk8u512-b09</title>
-    <link rel="alternate" href="https://adoptium.net/releases.html?variant=openjdk8&amp;jvmVariant=hotspot" />
-    <author>
-      <name />
-    </author>
-    <id />
-    <modified>2026-11-05T19:13:48Z</modified>
-    <issued>2026-11-05T19:13:48Z</issued>
-    <summary type="text/plain" mode="escaped">Adoptium jdk8 windows x64 -- jdk8u512-b09 -- Thu Nov 05 19:13:48 UTC 2026</summary>
-    <dc:date>2026-11-05T19:13:48Z</dc:date>
   </entry>
   <entry>
     <title>Python 3 mac --  3.15.2</title>
