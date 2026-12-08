@@ -32,6 +32,42 @@
   <dc:subject>Video player</dc:subject>
   <dc:subject>VLC</dc:subject>
   <entry>
+    <title>Python 3 mac --  3.15.3</title>
+    <link rel="alternate" href="https://www.python.org/downloads/mac-osx/" />
+    <author>
+      <name />
+    </author>
+    <id />
+    <modified>2026-12-08T22:46:18Z</modified>
+    <issued>2026-12-08T22:46:18Z</issued>
+    <summary type="text/plain" mode="escaped">Python 3 mac --  3.15.3 -- Tue Dec 08 22:46:18 UTC 2026</summary>
+    <dc:date>2026-12-08T22:46:18Z</dc:date>
+  </entry>
+  <entry>
+    <title>Python 3 windows --  3.15.3</title>
+    <link rel="alternate" href="https://www.python.org/downloads/windows/" />
+    <author>
+      <name />
+    </author>
+    <id />
+    <modified>2026-12-08T22:46:10Z</modified>
+    <issued>2026-12-08T22:46:10Z</issued>
+    <summary type="text/plain" mode="escaped">Python 3 windows --  3.15.3 -- Tue Dec 08 22:46:10 UTC 2026</summary>
+    <dc:date>2026-12-08T22:46:10Z</dc:date>
+  </entry>
+  <entry>
+    <title>Python 3 source --  3.15.3</title>
+    <link rel="alternate" href="https://www.python.org/downloads/source/" />
+    <author>
+      <name />
+    </author>
+    <id />
+    <modified>2026-12-08T22:46:03Z</modified>
+    <issued>2026-12-08T22:46:03Z</issued>
+    <summary type="text/plain" mode="escaped">Python 3 source --  3.15.3 -- Tue Dec 08 22:46:03 UTC 2026</summary>
+    <dc:date>2026-12-08T22:46:03Z</dc:date>
+  </entry>
+  <entry>
     <title>Adoptium jdk8 windows x64 -- jdk8u514-b01</title>
     <link rel="alternate" href="https://adoptium.net/releases.html?variant=openjdk8&amp;jvmVariant=hotspot" />
     <author>
@@ -222,42 +258,6 @@
     <issued>2026-11-06T18:40:09Z</issued>
     <summary type="text/plain" mode="escaped">K-Lite Codec Pack Basic -- 20.1.0 to 20.2.0 ~ 2026-11-06 -- Fri Nov 06 18:40:09 UTC 2026</summary>
     <dc:date>2026-11-06T18:40:09Z</dc:date>
-  </entry>
-  <entry>
-    <title>Python 3 mac --  3.15.2</title>
-    <link rel="alternate" href="https://www.python.org/downloads/mac-osx/" />
-    <author>
-      <name />
-    </author>
-    <id />
-    <modified>2026-10-29T17:45:26Z</modified>
-    <issued>2026-10-29T17:45:26Z</issued>
-    <summary type="text/plain" mode="escaped">Python 3 mac --  3.15.2 -- Thu Oct 29 17:45:26 UTC 2026</summary>
-    <dc:date>2026-10-29T17:45:26Z</dc:date>
-  </entry>
-  <entry>
-    <title>Python 3 source --  3.15.2</title>
-    <link rel="alternate" href="https://www.python.org/downloads/source/" />
-    <author>
-      <name />
-    </author>
-    <id />
-    <modified>2026-10-26T09:36:01Z</modified>
-    <issued>2026-10-26T09:36:01Z</issued>
-    <summary type="text/plain" mode="escaped">Python 3 source --  3.15.2 -- Mon Oct 26 09:36:01 UTC 2026</summary>
-    <dc:date>2026-10-26T09:36:01Z</dc:date>
-  </entry>
-  <entry>
-    <title>Python 3 windows --  3.15.2</title>
-    <link rel="alternate" href="https://www.python.org/downloads/windows/" />
-    <author>
-      <name />
-    </author>
-    <id />
-    <modified>2026-10-26T09:35:46Z</modified>
-    <issued>2026-10-26T09:35:46Z</issued>
-    <summary type="text/plain" mode="escaped">Python 3 windows --  3.15.2 -- Mon Oct 26 09:35:46 UTC 2026</summary>
-    <dc:date>2026-10-26T09:35:46Z</dc:date>
   </entry>
   <entry>
     <title>VeraCrypt -- Latest Stable Release - 1.26.30 (Saturday October 24th, 2026)</title>
