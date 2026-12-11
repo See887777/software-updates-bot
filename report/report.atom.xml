@@ -32,6 +32,18 @@
   <dc:subject>Video player</dc:subject>
   <dc:subject>VLC</dc:subject>
   <entry>
+    <title>Gradle -- 9.9.4</title>
+    <link rel="alternate" href="https://gradle.org/releases/" />
+    <author>
+      <name />
+    </author>
+    <id />
+    <modified>2026-12-11T09:55:05Z</modified>
+    <issued>2026-12-11T09:55:05Z</issued>
+    <summary type="text/plain" mode="escaped">Gradle -- 9.9.4 -- Fri Dec 11 09:55:05 UTC 2026</summary>
+    <dc:date>2026-12-11T09:55:05Z</dc:date>
+  </entry>
+  <entry>
     <title>Python 3 mac --  3.15.3</title>
     <link rel="alternate" href="https://www.python.org/downloads/mac-osx/" />
     <author>
@@ -78,18 +90,6 @@
     <issued>2026-11-29T22:22:00Z</issued>
     <summary type="text/plain" mode="escaped">Adoptium jdk8 windows x64 -- jdk8u514-b01 -- Sun Nov 29 22:22:00 UTC 2026</summary>
     <dc:date>2026-11-29T22:22:00Z</dc:date>
-  </entry>
-  <entry>
-    <title>Gradle -- 9.9.3</title>
-    <link rel="alternate" href="https://gradle.org/releases/" />
-    <author>
-      <name />
-    </author>
-    <id />
-    <modified>2026-11-27T23:49:42Z</modified>
-    <issued>2026-11-27T23:49:42Z</issued>
-    <summary type="text/plain" mode="escaped">Gradle -- 9.9.3 -- Fri Nov 27 23:49:42 UTC 2026</summary>
-    <dc:date>2026-11-27T23:49:42Z</dc:date>
   </entry>
   <entry>
     <title>Adoptium jdk11 windows x64 -- jdk-11.0.33.1+1</title>

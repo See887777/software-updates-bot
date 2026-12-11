@@ -1,10 +1,10 @@
 |Software|Version|Website|Check date|
 |---|---|---|---|
+|![logo](../media/logo/gradle.png) Gradle|9.9.4|[gradle.org](https://gradle.org/releases/)|Fri Dec 11 09:55:05 UTC 2026|
 |![logo](../media/logo/python.png) Python 3 mac| 3.15.3|[www.python.org](https://www.python.org/downloads/mac-osx/)|Tue Dec 08 22:46:18 UTC 2026|
 |![logo](../media/logo/python.png) Python 3 windows| 3.15.3|[www.python.org](https://www.python.org/downloads/windows/)|Tue Dec 08 22:46:10 UTC 2026|
 |![logo](../media/logo/python.png) Python 3 source| 3.15.3|[www.python.org](https://www.python.org/downloads/source/)|Tue Dec 08 22:46:03 UTC 2026|
 |![logo](../media/logo/java.png) Adoptium jdk8 windows x64|jdk8u514-b01|[adoptium.net](https://adoptium.net/releases.html?variant=openjdk8&jvmVariant=hotspot)|Sun Nov 29 22:22:00 UTC 2026|
-|![logo](../media/logo/gradle.png) Gradle|9.9.3|[gradle.org](https://gradle.org/releases/)|Fri Nov 27 23:49:42 UTC 2026|
 |![logo](../media/logo/java.png) Adoptium jdk11 windows x64|jdk-11.0.33.1+1|[adoptium.net](https://adoptium.net/releases.html?variant=openjdk11&jvmVariant=hotspot)|Fri Nov 27 23:49:41 UTC 2026|
 |![logo](../media/logo/java.png) Adoptium jdk8 mac x64|jdk8u514-b01|[adoptium.net](https://adoptium.net/releases.html?variant=openjdk8&jvmVariant=hotspot)|Wed Nov 25 23:52:49 UTC 2026|
 |![logo](../media/logo/gpg4win.png) GPG4Win|5.1.2 (2026-11-20)|[www.gpg4win.org](https://www.gpg4win.org/get-gpg4win.html)|Fri Nov 20 22:26:48 UTC 2026|
