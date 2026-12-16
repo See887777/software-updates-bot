@@ -60,6 +60,15 @@
     <dc:subject>Video player</dc:subject>
     <dc:subject>VLC</dc:subject>
     <item>
+      <title>Les Cast Codeurs (French podcast) -- LCC 346 - Un lapin râle contre Rust</title>
+      <link>https://lescastcodeurs.com</link>
+      <description>Les Cast Codeurs (French podcast) -- LCC 346 - Un lapin râle contre Rust -- Wed Dec 16 09:01:40 UTC 2026</description>
+      <category>Podcast</category>
+      <pubDate>Wed, 16 Dec 2026 09:01:40 GMT</pubDate>
+      <guid isPermaLink="false" />
+      <dc:date>2026-12-16T09:01:40Z</dc:date>
+    </item>
+    <item>
       <title>Intel Bluetooth Drivers -- 24.90.0</title>
       <link>https://www.techpowerup.com/download/intel-wireless-bluetooth-drivers/</link>
       <description>Intel Bluetooth Drivers -- 24.90.0 -- Sat Dec 12 04:44:15 UTC 2026</description>
@@ -234,15 +243,6 @@
       <pubDate>Wed, 18 Nov 2026 22:46:28 GMT</pubDate>
       <guid isPermaLink="false" />
       <dc:date>2026-11-18T22:46:28Z</dc:date>
-    </item>
-    <item>
-      <title>Les Cast Codeurs (French podcast) -- LCC 345 - Rust in peace, Java ressuscite</title>
-      <link>https://lescastcodeurs.com</link>
-      <description>Les Cast Codeurs (French podcast) -- LCC 345 - Rust in peace, Java ressuscite -- Tue Nov 17 17:12:02 UTC 2026</description>
-      <category>Podcast</category>
-      <pubDate>Tue, 17 Nov 2026 17:12:02 GMT</pubDate>
-      <guid isPermaLink="false" />
-      <dc:date>2026-11-17T17:12:02Z</dc:date>
     </item>
     <item>
       <title>PostgreSQL 14 -- 14.25</title>
