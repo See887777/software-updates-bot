@@ -6,8 +6,8 @@
       ],
       "name": "7+ Taskbar Tweaker",
       "website": "https://ramensoftware.com/7-taskbar-tweaker",
-      "version": "v5.15.4 (December 24, 2025)",
-      "checkDate": "Dec 25, 2025, 12:55:14 AM",
+      "version": "v\".$changelog_from_version.\" \"; if(substr($changelog, 0, strlen($version_html_title)) == $version_html_title) { $changelog = \"\"; } else { $pos = strpos($changelog, \" \".$version_html_title); if($pos !== false) $changelog = substr($changelog, 0, $pos); } } return $changelog; } function handle_version_request($d, $changelog = null) { global $wpdb, $wp_dlm_db_stats; // Temporary disable update 5.12->5.12.1 /*if( isset($_SERVER['HTTP_USER_AGENT']) && $_SERVER['HTTP_USER_AGENT'] == 'SevenPlusTaskbarTweaker/5.12' && $d->dlversion == '5.12.1' ) { return \"0\\0\"; }*/ $out_text = $d->dlversion; if(isset($changelog)) { // 7+ Taskbar Tweaker and Textify. if (in_array($d->id, [30, 41, 53])) { $changelog = str_replace( array(\"\", \"\", \"",
+      "checkDate": "Dec 17, 2026, 5:26:27 PM",
       "logo": "SEVEN_TT"
     },
     {

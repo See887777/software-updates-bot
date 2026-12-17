@@ -1,5 +1,6 @@
 |Software|Version|Website|Check date|
 |---|---|---|---|
+|![logo](../media/logo/7tt.png) 7+ Taskbar Tweaker|v".$changelog_from_version." "; if(substr($changelog, 0, strlen($version_html_title)) == $version_html_title) { $changelog = ""; } else { $pos = strpos($changelog, " ".$version_html_title); if($pos !== false) $changelog = substr($changelog, 0, $pos); } } return $changelog; } function handle_version_request($d, $changelog = null) { global $wpdb, $wp_dlm_db_stats; // Temporary disable update 5.12->5.12.1 /*if( isset($_SERVER['HTTP_USER_AGENT']) && $_SERVER['HTTP_USER_AGENT'] == 'SevenPlusTaskbarTweaker/5.12' && $d->dlversion == '5.12.1' ) { return "0\0"; }*/ $out_text = $d->dlversion; if(isset($changelog)) { // 7+ Taskbar Tweaker and Textify. if (in_array($d->id, [30, 41, 53])) { $changelog = str_replace( array("", "", "|[ramensoftware.com](https://ramensoftware.com/7-taskbar-tweaker)|Thu Dec 17 17:26:27 UTC 2026|
 |![logo](../media/logo/castcodeurs.png) Les Cast Codeurs (French podcast)|LCC 346 - Un lapin râle contre Rust|[lescastcodeurs.com](https://lescastcodeurs.com)|Wed Dec 16 09:01:40 UTC 2026|
 |![logo](../media/logo/intel.png) Intel Bluetooth Drivers|24.90.0|[www.techpowerup.com](https://www.techpowerup.com/download/intel-wireless-bluetooth-drivers/)|Sat Dec 12 04:44:15 UTC 2026|
 |![logo](../media/logo/gradle.png) Gradle|9.9.4|[gradle.org](https://gradle.org/releases/)|Fri Dec 11 09:55:05 UTC 2026|
@@ -25,7 +26,6 @@
 |![logo](../media/logo/vlc.png) VLC|3.0.24|[www.videolan.org](https://www.videolan.org/vlc/)|Tue Sep 22 15:56:11 UTC 2026|
 |![logo](../media/logo/mariadb.png) MariaDB 10.6|10.6.28|[downloads.mariadb.org](https://downloads.mariadb.org)|Thu Aug 13 20:30:07 UTC 2026|
 |![logo](../media/logo/inkscape.png) Inkscape|1.4.4|[inkscape.org](https://inkscape.org)|Wed May 06 17:21:57 UTC 2026|
-|![logo](../media/logo/7tt.png) 7+ Taskbar Tweaker|v5.15.4 (December 24, 2025)|[ramensoftware.com](https://ramensoftware.com/7-taskbar-tweaker)|Thu Dec 25 00:55:14 UTC 2025|
 |![logo](../media/logo/postgresql.png) PostgreSQL 13|13.23|[www.postgresql.org](https://www.postgresql.org/download/)|Thu Nov 13 16:14:53 UTC 2025|
 |![logo](../media/logo/mariadb.png) MariaDB 10.5|10.5.29|[downloads.mariadb.org](https://downloads.mariadb.org)|Thu May 08 08:15:42 UTC 2025|
 |![logo](../media/logo/throttlestop.png) ThrottleStop|9.7.3|[www.techpowerup.com](https://www.techpowerup.com/download/techpowerup-throttlestop/)|Wed Apr 02 16:12:55 UTC 2025|

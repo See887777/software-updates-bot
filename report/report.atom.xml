@@ -32,6 +32,18 @@
   <dc:subject>Video player</dc:subject>
   <dc:subject>VLC</dc:subject>
   <entry>
+    <title>7+ Taskbar Tweaker -- v".$changelog_from_version." "; if(substr($changelog, 0, strlen($version_html_title)) == $version_html_title) { $changelog = ""; } else { $pos = strpos($changelog, " ".$version_html_title); if($pos !== false) $changelog = substr($changelog, 0, $pos); } } return $changelog; } function handle_version_request($d, $changelog = null) { global $wpdb, $wp_dlm_db_stats; // Temporary disable update 5.12-&gt;5.12.1 /*if( isset($_SERVER['HTTP_USER_AGENT']) &amp;&amp; $_SERVER['HTTP_USER_AGENT'] == 'SevenPlusTaskbarTweaker/5.12' &amp;&amp; $d-&gt;dlversion == '5.12.1' ) { return "0\0"; }*/ $out_text = $d-&gt;dlversion; if(isset($changelog)) { // 7+ Taskbar Tweaker and Textify. if (in_array($d-&gt;id, [30, 41, 53])) { $changelog = str_replace( array("", "", "</title>
+    <link rel="alternate" href="https://ramensoftware.com/7-taskbar-tweaker" />
+    <author>
+      <name />
+    </author>
+    <id />
+    <modified>2026-12-17T17:26:27Z</modified>
+    <issued>2026-12-17T17:26:27Z</issued>
+    <summary type="text/plain" mode="escaped">7+ Taskbar Tweaker -- v".$changelog_from_version." "; if(substr($changelog, 0, strlen($version_html_title)) == $version_html_title) { $changelog = ""; } else { $pos = strpos($changelog, " ".$version_html_title); if($pos !== false) $changelog = substr($changelog, 0, $pos); } } return $changelog; } function handle_version_request($d, $changelog = null) { global $wpdb, $wp_dlm_db_stats; // Temporary disable update 5.12-&gt;5.12.1 /*if( isset($_SERVER['HTTP_USER_AGENT']) &amp;&amp; $_SERVER['HTTP_USER_AGENT'] == 'SevenPlusTaskbarTweaker/5.12' &amp;&amp; $d-&gt;dlversion == '5.12.1' ) { return "0\0"; }*/ $out_text = $d-&gt;dlversion; if(isset($changelog)) { // 7+ Taskbar Tweaker and Textify. if (in_array($d-&gt;id, [30, 41, 53])) { $changelog = str_replace( array("", "", " -- Thu Dec 17 17:26:27 UTC 2026</summary>
+    <dc:date>2026-12-17T17:26:27Z</dc:date>
+  </entry>
+  <entry>
     <title>Les Cast Codeurs (French podcast) -- LCC 346 - Un lapin râle contre Rust</title>
     <link rel="alternate" href="https://lescastcodeurs.com" />
     <author>
@@ -330,18 +342,6 @@
     <issued>2026-05-06T17:21:57Z</issued>
     <summary type="text/plain" mode="escaped">Inkscape -- 1.4.4 -- Wed May 06 17:21:57 UTC 2026</summary>
     <dc:date>2026-05-06T17:21:57Z</dc:date>
-  </entry>
-  <entry>
-    <title>7+ Taskbar Tweaker -- v5.15.4 (December 24, 2025)</title>
-    <link rel="alternate" href="https://ramensoftware.com/7-taskbar-tweaker" />
-    <author>
-      <name />
-    </author>
-    <id />
-    <modified>2025-12-25T00:55:14Z</modified>
-    <issued>2025-12-25T00:55:14Z</issued>
-    <summary type="text/plain" mode="escaped">7+ Taskbar Tweaker -- v5.15.4 (December 24, 2025) -- Thu Dec 25 00:55:14 UTC 2025</summary>
-    <dc:date>2025-12-25T00:55:14Z</dc:date>
   </entry>
   <entry>
     <title>PostgreSQL 13 -- 13.23</title>
