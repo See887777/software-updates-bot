@@ -32,6 +32,18 @@
   <dc:subject>Video player</dc:subject>
   <dc:subject>VLC</dc:subject>
   <entry>
+    <title>Spring Boot -- 4.2.1.RELEASE</title>
+    <link rel="alternate" href="https://start.spring.io" />
+    <author>
+      <name />
+    </author>
+    <id />
+    <modified>2026-12-18T10:11:10Z</modified>
+    <issued>2026-12-18T10:11:10Z</issued>
+    <summary type="text/plain" mode="escaped">Spring Boot -- 4.2.1.RELEASE -- Fri Dec 18 10:11:10 UTC 2026</summary>
+    <dc:date>2026-12-18T10:11:10Z</dc:date>
+  </entry>
+  <entry>
     <title>K-Lite Codec Pack Basic -- 20.2.0 to 20.3.0 ~ 2026-12-17</title>
     <link rel="alternate" href="https://www.codecguide.com/download_k-lite_codec_pack_basic.htm" />
     <author>
@@ -222,18 +234,6 @@
     <issued>2026-11-20T12:18:41Z</issued>
     <summary type="text/plain" mode="escaped">Adoptium jdk17 mac x64 -- jdk-17.0.21.1+2 -- Fri Nov 20 12:18:41 UTC 2026</summary>
     <dc:date>2026-11-20T12:18:41Z</dc:date>
-  </entry>
-  <entry>
-    <title>Spring Boot -- 4.2.0.RELEASE</title>
-    <link rel="alternate" href="https://start.spring.io" />
-    <author>
-      <name />
-    </author>
-    <id />
-    <modified>2026-11-20T12:18:30Z</modified>
-    <issued>2026-11-20T12:18:30Z</issued>
-    <summary type="text/plain" mode="escaped">Spring Boot -- 4.2.0.RELEASE -- Fri Nov 20 12:18:30 UTC 2026</summary>
-    <dc:date>2026-11-20T12:18:30Z</dc:date>
   </entry>
   <entry>
     <title>Adoptium jdk17 windows x64 -- jdk-17.0.21.1+2</title>
